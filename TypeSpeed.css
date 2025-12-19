@@ -1,0 +1,59 @@
+ .c1{       border: 2px solid purple;
+            width:1200px;
+            height: 400px;
+            text-align: center;
+            background-color:rgb(196, 228, 233);
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 10px;
+        }
+        .c1 h1{
+            color: rgb(255, 0, 123);
+        }
+        .B1{
+            background-color: rgb(11, 223, 11);
+            float: right;
+            margin-right: 200px;
+            color: white;
+            width: 100px;
+            height: 30px;
+            
+        }
+        .B2{
+            background-color: rgb(234, 10, 10);
+            color: yellow;
+            margin-right:  20px;
+        }
+        .B3{
+            color: blue;
+           
+        }
+        .text{
+          width: 1000px;
+          height: 100px;
+        }
+        .timer{
+          color: white;
+          font-weight: bold;
+          border: 2px solid black;
+          width: 70px;
+          background-color: rgb(167, 13, 143);
+          border-radius: 100px;
+          float: left;
+          margin-left: 100px;
+        }
+        .paragraph{
+          padding: 40px;
+        }
+       .message{
+        display: flex;
+        margin-bottom: 200px;
+        justify-content: space-around;
+       }
+       .pass{
+        color: rgb(55, 12, 248);
+        font-size: large;
+       }
+       .fail{
+        color: red;
+       }

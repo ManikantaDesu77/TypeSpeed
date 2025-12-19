@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeSpeed</title>
+    <link rel="stylesheet" href="TypeSpeed.css">
+    <script src="TypeSpeed.js"></script>
+  </head>
+
+  <body>
+      <div class="c1">
+        <h1>Welcome to TypeSpeed Test</h1>
+        
+        <button class="B1" id="startBtn" onclick="strtTest()">Start Test</button>
+        
+        <div class="timer" id="timer">2:00</div>
+        <div class="paragraph" id="paragraph">
+        AI technology will be deeply integrated into daily life, shifting from a tool to a foundational layer for business and society, driving hyper-personalized experiences in healthcare, education, powering autonomous systems in transport and robotics, automating complex tasks with advanced agents, and raising critical ethical questions about job displacement, data privacy, and the very definition of human-AI collaboration, with potential for both unprecedented progress and new societal risks.
+        </div>
+
+        <textarea class="text" id="input" placeholder="Enter text here" disabled></textarea><br><br>
+
+        
+        <button class="B2" id="stopBtn" onclick="stopTest()">Stop</button> 
+        <button class="B3" id="result" onclick="result()">RESULT</button>
+
+        <div class="message">
+       <P class="pass">PASS → At least 40 words</P> 
+       <P class="fail">FAIL → Less than 40 words</P>
+        </div>
+      </div>  
+
+        <div class="resultBox" id="resultBox">
+            <p><strong>Words Typed:</strong> <span id="words">0</span></p>
+            <p><strong>WPM:</strong> <span id="wpm">0</span></p>
+            <p><strong>Status:</strong> <span id="status">---</span></p>
+        </div>
+
+        
+  </body>
+
+
+</html>
